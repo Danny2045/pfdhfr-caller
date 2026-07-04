@@ -1,0 +1,160 @@
+
+>PV775526.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775525.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775524.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775523.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775522.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775521.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: TTA -> L   I164L
+  mutations: N51I, C59R, S108N, I164L
+  category : high-level pyrimethamine resistance
+
+>PV775520.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775519.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775518.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: TTA -> L   I164L
+  mutations: N51I, C59R, S108N, I164L
+  category : high-level pyrimethamine resistance
+
+>PV775517.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775516.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775515.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775514.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: TGT -> C   C59
+  codon 108: AAC -> N   S108N
+  codon 164: TTA -> L   I164L
+  mutations: N51I, S108N, I164L
+  category : high-level pyrimethamine resistance
+
+>PV775513.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775512.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775511.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775510.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775509.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
+
+>PV775508.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: TTA -> L   I164L
+  mutations: N51I, C59R, S108N, I164L
+  category : high-level pyrimethamine resistance
+
+>PV775507.1   (594 bp)
+  codon  51: ATT -> I   N51I
+  codon  59: CGT -> R   C59R
+  codon 108: AAC -> N   S108N
+  codon 164: ATA -> I   I164
+  mutations: N51I, C59R, S108N
+  category : high-level pyrimethamine resistance
