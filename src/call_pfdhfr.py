@@ -20,8 +20,13 @@ DHFR_PANEL = [(51, "N"), (59, "C"), (108, "S"), (164, "I")]
 
 
 def label_kind(label: str) -> str:
-    """Classify an engine label into 'wt', 'mut', or 'ambig'."""
-    if label.endswith("?"):
+    """Classify an engine label into 'wt', 'mut', or 'ambig'.
+
+    A trailing '?' (untranslatable codon: N/gap/non-ACGT) or '*' (stop codon
+    where a coding residue is expected) is ambiguous -> forces indeterminate.
+    The tool refuses to call a biologically impossible/broken codon.
+    """
+    if label.endswith("?") or label.endswith("*"):
         return "ambig"
     # wild-type is 'AA' + number (e.g. 'S108'); mutation ends in an amino-acid letter
     return "mut" if label[-1].isalpha() and not label[-1].isdigit() else "wt"

@@ -80,5 +80,11 @@ check("ambiguous codon at 108 -> indeterminate (fails safe)",
       label_kind(labels[2]) == "ambig" and cat.startswith("indeterminate"),
       f"got {labels[2]}, '{cat}'")
 
+# --- Check 5: stop codon where a residue is expected -> indeterminate ---
+labels, cat = call_sequence(build_cds({51: "AAT", 59: "TGT", 108: "TAA", 164: "ATT"}))
+check("stop codon at 108 -> indeterminate (not called as a mutation)",
+      label_kind(labels[2]) == "ambig" and cat.startswith("indeterminate"),
+      f"got {labels[2]}, '{cat}'")
+
 print(f"\n{PASS} passed, {FAIL} failed")
 sys.exit(1 if FAIL else 0)
